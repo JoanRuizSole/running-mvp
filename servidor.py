@@ -2,11 +2,10 @@ from flask import Flask, request, jsonify
 from pymongo import MongoClient
 import urllib.parse
 import certifi
-
+import os
 
 app = Flask(__name__)
 
-import os
 
 # Connexió a la base de dades (configurar variables d'entorn o substituir per les teves credencials)
 usuari = urllib.parse.quote_plus(os.getenv("MONGO_USER", "EL_TEU_USUARI"))
