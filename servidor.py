@@ -3,12 +3,16 @@ from pymongo import MongoClient
 import urllib.parse
 import certifi
 
+
 app = Flask(__name__)
 
-# Connexió a la teva base de dades amb certificat segur
-usuari = urllib.parse.quote_plus("joanruizsole")
-contrasenya = urllib.parse.quote_plus("Quintanes@15")
-url_cluster = "cluster0.yud1xad.mongodb.net"
+import os
+
+# Connexió a la base de dades (configurar variables d'entorn o substituir per les teves credencials)
+usuari = urllib.parse.quote_plus(os.getenv("MONGO_USER", "EL_TEU_USUARI"))
+contrasenya = urllib.parse.quote_plus(os.getenv("MONGO_PASS", "LA_TEVA_CONTRASENYA"))
+url_cluster = os.getenv("MONGO_CLUSTER", "el_teu_cluster.mongodb.net")
+
 MONGO_URI = f"mongodb+srv://{usuari}:{contrasenya}@{url_cluster}/?retryWrites=true&w=majority"
 
 cliente = MongoClient(MONGO_URI, tlsCAFile=certifi.where())
