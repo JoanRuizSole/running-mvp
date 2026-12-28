@@ -16,12 +16,12 @@ Aplicació desenvolupada per portar un registre real i automàtic dels quilòmet
 
 ### Flux al rellotge Garmin
 <p align="center">
-  <img src="images/clifton.png" width="180" />
-  <img src="images/distance.png" width="180" />
-  <img src="images/registered.png" width="180" />
+  <img src="images/clifton.jfif" width="180" />
+  <img src="images/distance.jfif" width="180" />
+  <img src="images/registered.jfif" width="180" />
 </p>
 
 ### Panell Web ("El meu Garatge")
 <p align="center">
-  <img src="images/web.png" width="500" />
+  <img src="images/web.jfif" width="500" />
 </p>
